@@ -81,7 +81,10 @@ PlaywrightAutomation/
 3. **Login (`tests/login.spec.js`)**:
    - 1. Valid login using newly registered credentials + logout verification.
    - 2. Invalid credentials login check with error banner validation.
-   - 3. Empty credentials submission check with validation message.
+   - 3. Empty credentials submission che
+   
+   
+   ck with validation message.
    - Screenshots: `screenshots/login-success.png`, `screenshots/login-invalid-error.png`, `screenshots/login-empty-error.png`
 
 4. **Product Search (`tests/search.spec.js`)**:
